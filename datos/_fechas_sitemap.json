@@ -2,40 +2,44 @@
   "_nota": "Generado por construir_sitio.py: fecha de la última modificación real de cada página (lastmod del sitemap). La fecha cambia solo cuando cambia el HTML generado de esa página. No editar a mano.",
   "paginas": {
     "/": {
-      "fecha": "2026-10-07",
-      "sha256": "9b81da1fb0c4a88cf12933125f55cb3b5a1eae7b1e174585d620c0e800c834ab"
+      "fecha": "2026-12-29",
+      "sha256": "714cafe9d35c4058003daffb6630cebd219426eb20e9a0c996ff62688e24020d"
     },
     "/poliurea/": {
-      "fecha": "2026-10-07",
-      "sha256": "b2933436c4c8c5d6671eb486e6aa53e8708f958f87e96b65e3e4f7ca03ac9313"
+      "fecha": "2026-12-29",
+      "sha256": "19e0745877604448ab1587ac2580941583b79266e9b4ecce7dc10a110e5d726d"
+    },
+    "/impermeabilizacion/": {
+      "fecha": "2026-12-29",
+      "sha256": "4d64045c1d725987f74a7d9e760a74706b0e7fe95fe19a32363735bee8c1a71a"
     },
     "/aplicaciones/": {
-      "fecha": "2026-10-07",
-      "sha256": "5fee61e869bddf2c68d722c2e063417d0f4d5d6d1810640b6a4ad471d302004b"
+      "fecha": "2026-12-29",
+      "sha256": "c38f03bf8d568aa1404d5e1ce597586ddb08deecf3eb0ba280c1e9a0bb0ce6dd"
     },
     "/proceso/": {
-      "fecha": "2026-10-07",
-      "sha256": "5f2cbba0031fe21f37ba842146938267fd3cc88450284b693e7e5b09a99ce179"
+      "fecha": "2026-12-29",
+      "sha256": "04fab1f194734bb5e786f66205eafb8f09074beace70afc2dbad4adb9ac23812"
     },
     "/trabajos/": {
-      "fecha": "2026-10-07",
-      "sha256": "e90df1e18bad07a515d9418557d3bf0f424b1f841e483c75ecf21c46109c1cd0"
+      "fecha": "2026-12-29",
+      "sha256": "467be1ded14a537d4ccc66ec812b338891dd26cf6810afaf9327833d7cbf6dfd"
     },
     "/equipo/": {
-      "fecha": "2026-10-07",
-      "sha256": "4ec5cffa4bd9c2675a89775a7ed1e2b27117d4991abfca11638924dcb8724a2a"
+      "fecha": "2026-12-29",
+      "sha256": "d99e0cdf6b7cb3c2f04f0af4d864c2e3c9018483442222533aac7804e062e0f7"
     },
     "/contacto/": {
-      "fecha": "2026-10-07",
-      "sha256": "96df1289abd4d83236802742faff4a94864ef2c07b085ae663811f3e46e63a9c"
+      "fecha": "2026-12-29",
+      "sha256": "d45036a2d33283186ab04a541605a22509aec47075c5bf3c4e4d079082e40363"
     },
     "/privacidad/": {
-      "fecha": "2026-10-07",
-      "sha256": "2ac054caeda81ec6beb752ba902fa05a8b3342ef5fc7f0191e5e5cf7c2edd4d0"
+      "fecha": "2026-12-29",
+      "sha256": "a8dba2341f8a6f1a51cd2ed32e3dfc4b4d949633baf5cfd96181ce5887527672"
     },
     "/aviso-legal/": {
-      "fecha": "2026-10-07",
-      "sha256": "3b1c17f4fa89b74a58c209fb80805dc037a007cd11f291b9b572dca0468afb6d"
+      "fecha": "2026-12-29",
+      "sha256": "eb71ff4ae74fb7aa9d75148b4feb0fb78387a4ccd1c1cc1f01f6f75e4e8ecc47"
     }
   }
 }

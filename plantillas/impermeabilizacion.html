@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% import '_macros.html' as m with context %}
+{% set miga = "Impermeabilización" %}
+{% block titulo %}Impermeabilización en Panamá: techos y losas | LOPSA{% endblock %}
+{% block descripcion %}Impermeabilización de techos de zinc, losas, azoteas y canales en Panamá con poliurea caliente. Diagnóstico, equipo propio y garantía de 10 años en cubiertas.{% endblock %}
+{% block canonical %}/impermeabilizacion/{% endblock %}
+{% block cabeza %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+{% for p in impermeabilizacion.preguntas %}{"@type": "Question", "name": {{ p.pregunta | tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ p.respuesta | tojson }}}}{% if not loop.last %},{% endif %}
+{% endfor %}]}
+</script>
+{% endblock %}
+{% block contenido %}
+<header class="pagina-intro">
+  <div class="contenedor">
+    <nav class="migas" aria-label="Ruta de navegación"><a href="/">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">{{ miga }}</span></nav>
+    <p class="etiqueta">Techos, losas y canales</p>
+    <h1>Impermeabilización en Panamá.</h1>
+    <p>Buscamos por dónde entra el agua, reparamos el soporte y lo protegemos con una membrana continua de poliurea caliente.</p>
+  </div>
+</header>
+<section class="seccion pagina-contenido" id="filtraciones">
+  <div class="contenedor">
+    <h2>Por qué se filtra<br>un techo en Panamá.</h2>
+    <p class="seccion__intro">Impermeabilizar no es solo cubrir. Si no se corrige la causa, el agua vuelve a entrar. Por eso empezamos por el diagnóstico.</p>
+    <ul class="beneficios">
+      {% for x in impermeabilizacion.motivos %}<li><strong>{{ x.titulo }}</strong><span>{{ x.texto }}</span></li>{% endfor %}
+    </ul>
+    <p class="seccion__intro"><a class="boton boton--marino" href="{{ wa(sitio.whatsapp_evaluar) }}" target="_blank" rel="noopener" data-wa="impermeabilizacion-diagnostico">Enviar fotos por WhatsApp</a></p>
+  </div>
+</section>
+<section class="seccion pagina-contenido seccion--hueso" id="superficies">
+  <div class="contenedor">
+    <div class="seccion__cabeza"><h2>Qué impermeabilizamos.</h2></div>
+    <div class="tarjetas">
+      {% for s in impermeabilizacion.superficies %}
+      <article class="tarjeta" id="{{ s.id }}">
+        <figure class="tarjeta__foto">{{ m.foto(s.imagen, s.alt, '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw') }}</figure>
+        <div class="tarjeta__cuerpo"><h3>{{ s.titulo }}</h3><p>{{ s.texto }}</p><a class="tarjeta__enlace" href="{{ wa(s.whatsapp) }}" target="_blank" rel="noopener" data-wa="impermeabilizacion-{{ s.id }}">{{ s.accion }} <span aria-hidden="true">↗</span></a></div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="seccion__intro">También protegemos tanques, pisos industriales y estacionamientos. <a href="/aplicaciones/">Vea todas las aplicaciones</a>.</p>
+  </div>
+</section>
+<section class="seccion pagina-contenido" id="sistema">
+  <div class="contenedor">
+    <div class="continuidad">
+      <div><p class="etiqueta">El sistema</p><h2>Una sola membrana, sin juntas ni traslapes.</h2></div>
+      <div><p>La poliurea se proyecta en caliente y forma en segundos una capa continua y flexible sobre la base preparada. Recubre esquinas, encuentros con muros y pasos de tuberías. En cubiertas ofrecemos garantía de 10 años contra filtraciones, por escrito.</p><p class="continuidad__nota"><a href="/poliurea/">Cómo funciona la poliurea en caliente y en qué se diferencia de otros sistemas</a>.</p></div>
+    </div>
+  </div>
+</section>
+<section class="seccion pagina-contenido seccion--hueso" id="etapas">
+  <div class="contenedor">
+    <h2>Cómo trabajamos.</h2>
+    <ul class="beneficios">
+      {% for x in impermeabilizacion.pasos %}<li><strong>{{ loop.index }}. {{ x.titulo }}</strong><span>{{ x.texto }}</span></li>{% endfor %}
+    </ul>
+    <p class="seccion__intro"><a href="/proceso/">Conozca cada etapa</a> o <a href="/trabajos/">vea trabajos realizados</a>.</p>
+  </div>
+</section>
+<section class="seccion pagina-contenido" id="preguntas">
+  <div class="contenedor preguntas__grid">
+    <div><p class="etiqueta">Antes de cotizar</p><h2>Preguntas sobre<br>impermeabilización.</h2></div>
+    <div class="faq">{% for p in impermeabilizacion.preguntas %}<details class="faq__item"><summary>{{ p.pregunta }}</summary><p>{{ p.respuesta }}</p></details>{% endfor %}</div>
+  </div>
+</section>
+{% endblock %}

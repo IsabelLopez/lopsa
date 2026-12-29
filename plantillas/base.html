@@ -70,7 +70,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 
 <main id="contenido">
 {% block contenido %}{% endblock %}
-{% if pagina in ['poliurea', 'aplicaciones', 'proceso', 'trabajos', 'equipo'] %}
+{% if pagina in ['poliurea', 'impermeabilizacion', 'aplicaciones', 'proceso', 'trabajos', 'equipo'] %}
 <div class="pagina-cierre"><div class="contenedor"><p>¿Lo vemos en su proyecto?<span>Conversemos sobre la superficie que necesita proteger.</span></p><a class="boton boton--marino" href="/contacto/">Solicitar cotización <span aria-hidden="true">↗</span></a></div></div>
 {% endif %}
 </main>
@@ -92,6 +92,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <nav class="pie__nav" aria-label="Enlaces del pie">
       <ul>
         {% for n in sitio.nav %}<li><a href="{{ n.url }}">{{ n.texto }}</a></li>{% endfor %}
+        <li><a href="/impermeabilizacion/">Impermeabilización en Panamá</a></li>
         <li><a href="/contacto/">Contacto</a></li>
         <li><a href="/aviso-legal/">Aviso legal</a></li>
         <li><a href="/privacidad/">Política de privacidad</a></li>

@@ -20,11 +20,12 @@ ESTATICOS = os.path.join(AQUI, "estaticos")
 DIST = os.path.join(AQUI, "dist")
 
 FECHAS_SITEMAP = os.path.join(DATOS, "_fechas_sitemap.json")
-URLS_SITEMAP = ["/", "/poliurea/", "/aplicaciones/", "/proceso/", "/trabajos/", "/equipo/", "/contacto/", "/privacidad/", "/aviso-legal/"]
+URLS_SITEMAP = ["/", "/poliurea/", "/impermeabilizacion/", "/aplicaciones/", "/proceso/", "/trabajos/", "/equipo/", "/contacto/", "/privacidad/", "/aviso-legal/"]
 
 PAGINAS = {
     "index.html": "index.html",
     "poliurea.html": "poliurea/index.html",
+    "impermeabilizacion.html": "impermeabilizacion/index.html",
     "aplicaciones.html": "aplicaciones/index.html",
     "proceso.html": "proceso/index.html",
     "trabajos.html": "trabajos/index.html",
@@ -80,6 +81,8 @@ def main():
         "sitio": sitio,
         "aplicaciones": cargar("aplicaciones.json"),
         "poliurea": cargar("poliurea.json"),
+        "poliurea_preguntas": cargar("poliurea_preguntas.json"),
+        "impermeabilizacion": cargar("impermeabilizacion.json"),
         "proceso": cargar("proceso.json"),
         "proyectos": cargar("proyectos.json"),
         "preguntas": cargar("preguntas.json"),

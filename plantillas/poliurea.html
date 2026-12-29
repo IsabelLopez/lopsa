@@ -1,16 +1,23 @@
 {% extends 'base.html' %}
 {% import '_macros.html' as m with context %}
 {% set miga = "La tecnología" %}
-{% block titulo %}Qué es la poliurea caliente | LOPSA Panamá{% endblock %}
-{% block descripcion %}Conozca qué es la poliurea caliente, sus aplicaciones, capas, durabilidad y diferencias con otros sistemas de impermeabilización.{% endblock %}
+{% block titulo %}Poliurea caliente o en caliente: qué es | LOPSA Panamá{% endblock %}
+{% block descripcion %}Qué es la poliurea en caliente, cómo se aplica, en qué superficies se usa y en qué se diferencia de otros sistemas. Aplicadores especialistas en Panamá.{% endblock %}
 {% block canonical %}/poliurea/{% endblock %}
+{% block cabeza %}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+{% for p in poliurea_preguntas %}{"@type": "Question", "name": {{ p.pregunta | tojson }}, "acceptedAnswer": {"@type": "Answer", "text": {{ p.respuesta | tojson }}}}{% if not loop.last %},{% endif %}
+{% endfor %}]}
+</script>
+{% endblock %}
 {% block contenido %}
 <header class="pagina-intro">
   <div class="contenedor">
     <nav class="migas" aria-label="Ruta de navegación"><a href="/">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">{{ miga }}</span></nav>
     <p class="etiqueta">La tecnología</p>
     <h1>¿Qué es la poliurea caliente?</h1>
-    <p>Una protección continua que se adapta a su superficie. Conozca cómo funciona y qué necesita cada proyecto.</p>
+    <p>También se conoce como poliurea en caliente. Es una protección continua que se adapta a su superficie: conozca cómo funciona y qué necesita cada proyecto.</p>
   </div>
 </header>
 <section class="seccion pagina-contenido" id="poliurea">
@@ -68,6 +75,12 @@
       </div>
       <div class="comparacion__notas">{% for nota in poliurea.comparativa.notas %}<p>{{ nota }}</p>{% endfor %}</div>
     </div>
+  </div>
+</section>
+<section class="seccion pagina-contenido seccion--hueso" id="preguntas">
+  <div class="contenedor preguntas__grid">
+    <div><p class="etiqueta">Resuelva sus dudas</p><h2>Preguntas sobre la<br>poliurea en caliente.</h2><p class="seccion__intro">¿Busca resolver una filtración? Vea nuestra página de <a href="/impermeabilizacion/">impermeabilización en Panamá</a>.</p></div>
+    <div class="faq">{% for p in poliurea_preguntas %}<details class="faq__item"><summary>{{ p.pregunta }}</summary><p>{{ p.respuesta }}</p></details>{% endfor %}</div>
   </div>
 </section>
 {% endblock %}

@@ -1,0 +1,26 @@
+{
+  "motivos": [
+    {"titulo": "Lluvia y agua estancada", "texto": "En los meses de lluvia, el agua busca la fisura, la junta abierta o el desagüe obstruido. Donde se empoza, el riesgo aumenta."},
+    {"titulo": "Sol y cambios de temperatura", "texto": "La cubierta se calienta de día y se enfría con el aguacero. Ese movimiento abre juntas, afloja fijaciones y desgasta los recubrimientos."},
+    {"titulo": "Detalles sin resolver", "texto": "Muchas filtraciones empiezan en un encuentro con el muro, un paso de tubería, un traslape o un tornillo, no en el centro del techo."}
+  ],
+  "superficies": [
+    {"id": "zinc", "titulo": "Impermeabilización de techos de zinc y galeras", "imagen": "app-zinc-v3", "alt": "Cuadrilla proyectando poliurea caliente sobre una cubierta de zinc", "texto": "Revisamos láminas, traslapes, tornillería y canales. Tratamos primero el óxido y los puntos de entrada de agua; después proyectamos una membrana continua sobre la cubierta. Si una lámina ya no sirve de soporte, se lo decimos en el diagnóstico.", "whatsapp": "Hola LOPSA, escribo desde lopsa.com.pa. Quiero cotizar la impermeabilización de un techo de zinc.", "accion": "Consultar por un techo de zinc"},
+    {"id": "losas", "titulo": "Impermeabilización de losas, azoteas y terrazas", "imagen": "app-losa-v3", "alt": "Membrana gris aplicada sobre una losa de concreto y sus encuentros con muros", "texto": "Evaluamos fisuras, juntas, pendientes y desagües. La membrana sube por los encuentros con muros y rodea las tuberías, sin traslapes. El acabado se define según el sol y el tránsito que tendrá la losa.", "whatsapp": "Hola LOPSA, escribo desde lopsa.com.pa. Quiero cotizar la impermeabilización de una losa o azotea de concreto.", "accion": "Consultar por una losa"},
+    {"id": "canales", "titulo": "Canales y estructuras metálicas", "imagen": "app-canal", "alt": "Aplicación de poliurea sobre el canal metálico de una galera industrial", "texto": "Un canal corroído puede parecer una filtración del techo. Reparamos y preparamos el metal, tratamos uniones y puntos de descarga, y lo protegemos con un recubrimiento continuo.", "whatsapp": "Hola LOPSA, escribo desde lopsa.com.pa. Quiero cotizar el recubrimiento de un canal o una estructura metálica.", "accion": "Consultar por un canal"}
+  ],
+  "pasos": [
+    {"titulo": "Diagnóstico", "texto": "Visitamos el lugar y revisamos el soporte, los puntos de entrada de agua, las pendientes y los desagües."},
+    {"titulo": "Preparación", "texto": "Limpiamos, reparamos y sellamos fisuras, juntas y tornillería. La membrana no sustituye estas reparaciones."},
+    {"titulo": "Aplicación", "texto": "Imprimamos y proyectamos la poliurea en caliente con equipo y personal propios, controlando el espesor especificado."},
+    {"titulo": "Acabado y entrega", "texto": "Aplicamos el acabado según el sol y el uso, revisamos los detalles y entregamos informe fotográfico y, en cubiertas, la garantía por escrito."}
+  ],
+  "preguntas": [
+    {"pregunta": "¿Cuál es el mejor impermeabilizante para un techo en Panamá?", "respuesta": "Depende del soporte, la pendiente, el sol y el uso. Un techo de zinc con óxido no necesita lo mismo que una losa transitable. LOPSA trabaja con poliurea caliente, que forma una membrana continua y flexible; antes de recomendarla evaluamos si la superficie es adecuada."},
+    {"pregunta": "¿Se puede impermeabilizar en temporada de lluvia?", "respuesta": "Sí, cuando hay una ventana de tiempo seco. El soporte debe estar limpio, sano y seco antes de aplicar, así que el trabajo se programa por zonas y según el clima."},
+    {"pregunta": "¿Hay que quitar el impermeabilizante anterior?", "respuesta": "Se revisa en la visita. Lo que está suelto o sin adherencia se retira; lo que permanece firme se evalúa, si hace falta con una prueba de adherencia, antes de recubrirlo."},
+    {"pregunta": "¿Qué garantía tiene la impermeabilización?", "respuesta": "Diez años contra filtraciones en cubiertas, por escrito. El alcance y las condiciones se detallan en la propuesta de cada proyecto."},
+    {"pregunta": "¿Cuánto cuesta impermeabilizar un techo o una losa?", "respuesta": "Depende del área, el estado de la superficie, las reparaciones, los accesos y el acabado. Envíenos fotos, metros cuadrados aproximados, ubicación y uso; con eso coordinamos la visita y preparamos una cotización detallada."},
+    {"pregunta": "¿Atienden en todo Panamá?", "respuesta": "Sí. Trabajamos en la Ciudad de Panamá y en todo el país. Los costos de movilización se detallan en la cotización."}
+  ]
+}
