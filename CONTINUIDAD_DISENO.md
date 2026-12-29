@@ -49,6 +49,15 @@ captura al relevo, debe ser pública, estar versionada o tener un enlace accesib
 
 ## Puntos de continuidad
 
+### 29-dic-2026 — página de impermeabilización y refuerzo de poliurea en caliente
+
+- **Estado: aprobado por Manuel para publicar el 29-dic.** Rama `web/impermeabilizacion-20261229`, sobre `d0ff7ee`.
+- **Alcance:** página nueva `/impermeabilizacion/` (causas de filtración, tres superficies, sistema, etapas y seis
+  preguntas); en `/poliurea/`, el término «poliurea en caliente», tres preguntas y enlace a la página nueva;
+  enlaces en Aplicaciones y en el pie. Reutiliza los componentes, estilos y fotos ya publicados.
+- **Indicación de Manuel:** el sitio solo habla de poliurea en caliente; no se compara con otros sistemas.
+- **Comprobado:** `verificar_sitio.py` con 12 páginas correctas; revisión visual a 1280 y 390 px.
+
 ### 07-oct-2026 — enlace visible a Instagram
 
 - **Hecho:** la web solo mencionaba Instagram en los datos estructurados (`sameAs`), sin enlace visible. Ahora hay
